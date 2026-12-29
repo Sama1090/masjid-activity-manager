@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376156363179",
+    "project_id": "shas-masjid-group04",
+    "storage_bucket": "shas-masjid-group04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376156363179:android:f0c082fc5f0d72a6d41aee",
+        "android_client_info": {
+          "package_name": "com.shas.masjid_activity_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQbLUdTBJk7bfEIF1KQ4FtrwtvkFp_S1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
